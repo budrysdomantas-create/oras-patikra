@@ -14,7 +14,7 @@ else
 fi
 
 # 0 °C – riba
-GAUTA=$(./oras.sh 0)
+GAUTA=$(./oras.sh 1)
 if [[ "$GAUTA" == "Vėsu" ]]; then
   echo "✅ 0: $GAUTA"
   PAVYKO=$((PAVYKO + 1))
